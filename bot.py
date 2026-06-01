@@ -8,8 +8,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BOT_TOKEN = "8594941035:AAEcIITvgaTchUVRc-lySXHWyngRT4EKY7U"
-OPENROUTER_API_KEY = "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"
 MODEL = "openrouter/auto"
 
 bot = Bot(token=BOT_TOKEN)
